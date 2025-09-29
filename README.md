@@ -1,0 +1,1 @@
+This will be a simple website storing recipes, using only HTML then later on css.
